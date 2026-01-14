@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CRÉDIT AGRICOLE MAROC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="log9.jpg" class="logo" alt="Logo CRÉDIT">
+    <h1>CRÉDIT AGRICOLE MAROC</h1>
+</header>
+
+<!-- ACCUEIL -->
+<div id="accueil" class="page active">
+    <div class="container">
+        <h2>Bienvenue sur votre espace bancaire sécurisé</h2>
+
+        <p class="welcome">
+            Bienvenue sur la plateforme en ligne CRÉDIT AGRICOLE MAROC.<br>
+            Accédez à vos services bancaires en toute simplicité et sécurité :
+            consultation de solde, historique des opérations, épargne, crédits et assurances.<br>
+            La confidentialité de vos données est notre priorité.
+        </p>
+
+        <button onclick="showPage('login')">ACCÉDEZ AU COMPTE</button>
+    </div>
+</div>
+
+<!-- LOGIN -->
+<div id="login" class="page">
+    <div class="container">
+        <h2>Connexion sécurisée</h2>
+
+        <input id="account" type="text" placeholder="Numéro de compte"><br><br>
+        <input id="password" type="password" placeholder="Mot de passe"><br>
+
+        <p id="loginMessage"></p>
+
+        <button onclick="login()">Se connecter</button>
+
+        <div class="nav-btns">
+            <button onclick="previousPage()">Précédent</button>
+            <button onclick="nextPage()">Suivant</button>
+        </div>
+    </div>
+</div>
+
+<!-- TABLEAU DE BORD -->
+<div id="dashboard" class="page">
+    <div class="container">
+        <h2>TABLEAU DE BORD</h2>
+
+        <p class="text-visible"><strong>SECTION RÉSERVÉE AUX COMPTES EXCÉDANT 500.000€</strong></p>
+        <p class="text-visible"><strong>NOM :</strong> JACQUET ADELINE</p>
+        <p class="text-visible"><strong>SOLDE :</strong> 2.500.000 € <span class="blink-red">(BLOQUÉ)</span></p>
+
+        <div class="services">
+            <button onclick="showPage('assurance')">ASSURANCE</button>
+            <button onclick="showPage('epargne')">ÉPARGNE</button>
+            <button onclick="showPage('credits')">CRÉDITS</button>
+            <button onclick="showPage('historique')">HISTORIQUE</button>
+        </div>
+
+        <button class="logout-btn" onclick="deconnexion()">DÉCONNEXION</button>
+
+        <div class="nav-btns">
+            <button onclick="previousPage()">Précédent</button>
+            <button onclick="nextPage()">Suivant</button>
+        </div>
+    </div>
+</div>
+
+<!-- ASSURANCE -->
+<div id="assurance" class="page">
+    <div class="container">
+        <h2>ASSURANCE</h2>
+        <p class="blink-red text-visible">COMPTE BLOQUÉ</p>
+        <p class="text-visible">Veuillez contacter le gestionnaire.</p>
+
+        <div class="nav-btns">
+            <button onclick="previousPage()">Précédent</button>
+            <button onclick="nextPage()">Suivant</button>
+        </div>
+    </div>
+</div>
+
+<!-- EPARGNE -->
+<div id="epargne" class="page">
+    <div class="container">
+        <h2>ÉPARGNE</h2>
+        <p class="blink-red text-visible">COMPTE BLOQUÉ</p>
+        <p class="text-visible">Veuillez contacter le gestionnaire.</p>
+
+        <div class="nav-btns">
+            <button onclick="previousPage()">Précédent</button>
+            <button onclick="nextPage()">Suivant</button>
+        </div>
+    </div>
+</div>
+
+<!-- CREDITS -->
+<div id="credits" class="page">
+    <div class="container">
+        <h2>CRÉDITS</h2>
+        <p class="blink-red text-visible">COMPTE BLOQUÉ</p>
+        <p class="text-visible">Veuillez contacter le gestionnaire.</p>
+
+        <div class="nav-btns">
+            <button onclick="previousPage()">Précédent</button>
+            <button onclick="nextPage()">Suivant</button>
+        </div>
+    </div>
+</div>
+
+<!-- HISTORIQUE -->
+<div id="historique" class="page">
+    <div class="container">
+        <h2>Historique des dépôts</h2>
+
+        <table>
+            <tr><th>Date</th><th>N° Compte</th><th>Montant</th></tr>
+            <tr><td>2010</td><td>••••2010</td><td>200 000 €</td></tr>
+            <tr><td>2011</td><td>••••2011</td><td>300 000 €</td></tr>
+            <tr><td>2012</td><td>••••2012</td><td>350 000 €</td></tr>
+            <tr><td>2013</td><td>••••2013</td><td>400 000 €</td></tr>
+            <tr><td>2014</td><td>••••2014</td><td>450 000 €</td></tr>
+            <tr><td>2015</td><td>••••2015</td><td>300 000 €</td></tr>
+            <tr><td>2016</td><td>••••2016</td><td>500 000 €</td></tr>
+            <tr><th colspan="2">Total</th><th>2.500.000 €</th></tr>
+        </table>
+
+        <div class="nav-btns">
+            <button onclick="previousPage()">Précédent</button>
+            <button onclick="nextPage()">Suivant</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    Bd Ba Hmad, Casablanca 20250 Maroc<br>
+    © 2026 CRÉDIT AGRICOLE MAROC – Tous droits réservés
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

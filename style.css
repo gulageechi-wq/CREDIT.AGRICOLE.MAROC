@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #0a3;
+    text-align: center;
+    margin: 0;
+    background-image: url("qrk.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* HEADER */
+header {
+    background: #0a3;
+    color: white;
+    padding: 20px;
+}
+
+.logo {
+    width: 150px;
+    display: block;
+    margin: 0 auto 8px auto;
+}
+
+/* PAGES */
+.page {
+    display: none;
+    padding: 20px;
+    min-height: 65vh;
+}
+
+.active {
+    display: block;
+}
+
+/* CONTAINER LISIBILITÉ */
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(0, 80, 0, 0.92);
+    color: white;
+    border-radius: 18px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+/* TEXTE IMPORTANT BLANC SUR VERT */
+.text-visible {
+    color: white;
+    background: #0a3;
+    padding: 6px 10px;
+    border-radius: 8px;
+    display: inline-block;
+    margin: 4px 0;
+}
+
+/* BOUTONS */
+button {
+    padding: 12px 26px;
+    border: none;
+    border-radius: 10px;
+    background: #0a3;
+    color: white;
+    cursor: pointer;
+    margin: 8px;
+    font-size: 16px;
+}
+
+.logout-btn{
+    margin-top: 25px;
+}
+
+/* TABLE */
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #0a3;
+    color: white;
+    border-radius: 6px;
+}
+
+td, th {
+    border: 1px solid white;
+    padding: 10px 14px;
+}
+
+/* FOOTER */
+footer {
+    padding: 14px;
+    background: #ffffffcc;
+    font-weight: bold;
+}
+
+/* CLIGNOTEMENT */
+.blink-red {
+    color: red;
+    font-weight: bold;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 700px){
+    .container{
+        max-width: 95%;
+        padding: 12px;
+    }
+
+    .logo{
+        width: 120px;
+    }
+
+    button{
+        width: 90%;
+    }
+}
